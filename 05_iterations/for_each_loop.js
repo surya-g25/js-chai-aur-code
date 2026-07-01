@@ -45,3 +45,13 @@ const coding=[
 coding.forEach( (item)=>{
     console.log(item.langName)
 })
+
+
+// what does FOR EACH loop returns 
+const codes=['js','cpp','rb','py']
+const values=codes.forEach( (item)=>{
+    console.log(item)
+    return item
+})
+console.log(values) // this will return undefined , as FOR EACH loop returns nothing (undefined)
+// to return items based on call back function, we use FILTER

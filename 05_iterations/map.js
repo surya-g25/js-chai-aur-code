@@ -1,0 +1,12 @@
+//**************************************** MAP ********************************
+
+// it returns a new array
+// MAP on ARRAYS
+const nums=[1,2,3,4,5,6,7,8,9,10]
+
+const nums2=nums.map( (num)=>num+10 ) // implicit return 
+console.log(nums2)
+
+// CHAINING METHOD
+const nums3= nums .map( (num)=>num*10) .map( (num)=>num+1) .filter( (num)=>num>40)
+console.log(nums3)
