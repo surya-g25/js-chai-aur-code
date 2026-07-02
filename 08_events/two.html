@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Chai aur Code</h1>
+    <button id="stop">stop</button>
+</body>
+<script>
+    //**************************************** SET TIMEOUT  ********************************
+    
+    //(example 1)
+    const sayName=function(){
+        console.log("Surya")
+    }
+    //this method executes the given handler function only ONCE after the given interval
+    setTimeout(sayName,3000) // 3000 => 3 secs
+
+    //(example 2)
+    //this function will change the text after 3 secs
+    const changeText=function(){
+        document.querySelector('h1').innerHTML='Best JS Series'
+    }
+    const clearing=setTimeout(changeText,3000)
+
+    //**************************************** CLEAR TIMEOUT  ********************************
+    //this will clear/stop the setTimeout on any event
+    //setTimeout reference should be given 
+
+    document.querySelector('#stop').addEventListener('click',function(){
+        clearTimeout(clearing) 
+        console.log('Cleared setTimeout')
+    })
+</script>
+</html>

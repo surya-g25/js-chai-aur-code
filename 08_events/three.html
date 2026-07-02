@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Chai aur Javascript</h1>
+    <button id="start">start</button>
+    <button id="stop">stop</button>
+</body>
+<script>
+    //**************************************** SET INTERVAL  ********************************
+    
+    //(example 1)
+    setInterval(() => {
+        console.log("hitesh")
+    }, 2000);
+    
+    //(example 2)
+    function print()
+    {
+        console.log("hitesh")
+    }
+    const set=setInterval(print,2000);
+
+    //(example 3)
+    function print(str)
+    {
+        console.log(str)
+    }
+    setInterval(print,2000,"Surya"); // third input is taken as the input for the function
+
+    //**************************************** CLEAR INTERVAL  ********************************
+    //this will stop setInterval of the given reference 
+    clearInterval(set)
+
+    //**************************************** PROJECT : start and stop interval  ********************************
+    let print
+    document.querySelector('#start').addEventListener('click',function(e){
+        //starting interval 
+        print=setInterval(() => {
+            console.log("Surya")
+        }, 2000);
+    })
+    //clearing interval
+    document.querySelector('#stop').addEventListener('click',function(){
+        clearInterval(print)
+    })
+</script>
+</html>
