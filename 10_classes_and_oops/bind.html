@@ -1,0 +1,27 @@
+//********************************************** BIND methods **************************************
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>React</title>
+</head>
+<body>
+    <button class="btn"> button</button>
+</body>
+<script>
+    class React{
+        constructor(){
+            this.library='library'
+            this.server='https://localhost/3000'
+            //here, initially this refers to button, since button.server=null, so it prints nothing
+            document.querySelector('.btn').addEventListener('click',this.handleClick.bind(this)) 
+        }
+        handleClick(){
+            console.log(this)
+            console.log(this.server)
+        }
+    }
+    const chai=new React()
+</script>
+</html>
